@@ -1,0 +1,442 @@
+apps:
+  - id: vscode
+    name: VS Code
+    description: Visual Studio Code editor
+    category: development
+    group: IDE
+    version: v1.85.0
+    install_method: winget
+    install_parameter: Microsoft.VisualStudioCode
+    sha256: ""
+    tags:
+      - editor
+      - dev
+
+  - id: github_desktop
+    name: GitHub Desktop
+    description: Git client desktop gui
+    category: development
+    group: Инструменты разработки
+    version: v3.3.0
+    install_method: winget
+    install_parameter: GitHub.GitHubDesktop
+    sha256: ""
+    tags:
+      - git
+      - client
+
+  - id: git
+    name: Git
+    description: Distributed version control system
+    category: development
+    group: Системы контроля версий
+    version: v2.43.0
+    install_method: winget
+    install_parameter: Git.Git
+    sha256: ""
+    tags:
+      - git
+      - vcs
+
+  - id: etcher
+    name: balenaEtcher
+    description: Flash OS images to SD cards & USB drives
+    category: development
+    group: Системные утилиты
+    version: v1.19.0
+    install_method: winget
+    install_parameter: Balena.Etcher
+    sha256: ""
+    tags:
+      - utility
+      - flash
+
+  - id: awesome_cli_agents
+    name: Awesome CLI Agents
+    description: 80+ terminal coding agents (goose, aider, claude code)
+    category: development
+    group: Awesome подборки
+    version: GitHub
+    install_method: direct_link
+    install_parameter: https://github.com/bradAGI/awesome-cli-coding-agents
+    sha256: ""
+    tags:
+      - awesome
+      - cli
+
+  - id: awesome_ai_cli
+    name: Awesome AI CLI
+    description: LLM integrations (gpt, gemini, ollama) into bash/zsh
+    category: development
+    group: Awesome подборки
+    version: GitHub
+    install_method: direct_link
+    install_parameter: https://github.com/MustCodeAl/awesome-ai-cli
+    sha256: ""
+    tags:
+      - awesome
+      - cli
+
+  - id: claude
+    name: Claude Desktop
+    description: Claude AI desktop assistant
+    category: ai
+    group: AI Ассистенты
+    version: v1.0.0
+    install_method: winget
+    install_parameter: Anthropic.Claude
+    sha256: ""
+    tags:
+      - ai
+      - assistant
+
+  - id: claude_cli
+    name: Claude CLI
+    description: Command line interface for Claude AI
+    category: ai
+    group: CLI Инструменты
+    version: v0.2.0
+    install_method: direct_link
+    install_parameter: https://github.com/anthropic/claude-cli/releases/latest/download/claude-cli.exe
+    sha256: ""
+    tags:
+      - ai
+      - cli
+
+  - id: codex
+    name: Codex Desktop
+    description: Codex AI coding partner
+    category: ai
+    group: AI Ассистенты
+    version: v1.0.0
+    install_method: direct_link
+    install_parameter: https://dummyurl.com/codex_setup.exe
+    sha256: ""
+    tags:
+      - ai
+      - coding
+
+  - id: codex_cli
+    name: Codex CLI
+    description: Codex CLI code helper
+    category: ai
+    group: CLI Инструменты
+    version: v0.1.0
+    install_method: direct_link
+    install_parameter: https://dummyurl.com/codex-cli.exe
+    sha256: ""
+    tags:
+      - ai
+      - cli
+
+  - id: antigravity2
+    name: Antigravity 2
+    description: Premium AI agent client
+    category: ai
+    group: AI Ассистенты
+    version: v2.0.0
+    install_method: direct_link
+    install_parameter: https://dummyurl.com/antigravity2_setup.exe
+    sha256: ""
+    tags:
+      - ai
+      - agent
+
+  - id: antigravity
+    name: Antigravity
+    description: AI agent workstation assistant
+    category: ai
+    group: AI Ассистенты
+    version: v1.0.0
+    install_method: direct_link
+    install_parameter: https://dummyurl.com/antigravity_setup.exe
+    sha256: ""
+    tags:
+      - ai
+      - agent
+
+  - id: antigravity_cli
+    name: Antigravity CLI
+    description: Command line terminal client for Antigravity
+    category: ai
+    group: CLI Инструменты
+    version: v1.0.0
+    install_method: direct_link
+    install_parameter: https://dummyurl.com/antigravity-cli.exe
+    sha256: ""
+    tags:
+      - ai
+      - cli
+
+  - id: awesome_ai_agents
+    name: Awesome AI Agents
+    description: 300+ agents, orchestrators and coding tools
+    category: ai
+    group: Awesome подборки
+    version: GitHub
+    install_method: direct_link
+    install_parameter: https://github.com/ARUNAGIRINATHAN-K/awesome-ai-agents-2026
+    sha256: ""
+    tags:
+      - awesome
+      - agents
+
+  - id: awesome_healthcare_ai
+    name: Awesome Health AI
+    description: Special healthcare AI systems & multi-agent approaches
+    category: ai
+    group: Awesome подборки
+    version: GitHub
+    install_method: direct_link
+    install_parameter: https://github.com/AgenticHealthAI/Awesome-AI-Agents-for-Healthcare
+    sha256: ""
+    tags:
+      - awesome
+      - healthcare
+
+  - id: obsidian
+    name: Obsidian
+    description: Personal markdown knowledge base and notes
+    category: ai
+    group: Прочее
+    version: v1.5.3
+    install_method: winget
+    install_parameter: Obsidian.Obsidian
+    sha256: ""
+    tags:
+      - notes
+      - markdown
+
+  - id: qbittorrent
+    name: qBittorrent
+    description: Free open source bittorrent client
+    category: open_source
+    group: Скачивание файлов
+    version: v4.6.2
+    install_method: winget
+    install_parameter: qBittorrent.qBittorrent
+    sha256: ""
+    tags:
+      - torrent
+      - client
+
+  - id: mixxx
+    name: Mixxx DJ
+    description: Open source DJ mixing software
+    category: open_source
+    group: Мультимедиа
+    version: v2.4.0
+    install_method: winget
+    install_parameter: Mixxx.Mixxx
+    sha256: ""
+    tags:
+      - audio
+      - dj
+
+  - id: bleachbit
+    name: BleachBit
+    description: Free space cleaner and privacy guard
+    category: open_source
+    group: Системные утилиты
+    version: v4.6.0
+    install_method: winget
+    install_parameter: BleachBit.BleachBit
+    sha256: ""
+    tags:
+      - cleaner
+      - system
+
+  - id: irfanview
+    name: IrfanView
+    description: Compact and fast image viewer graphic utility
+    category: open_source
+    group: Мультимедиа
+    version: v4.66
+    install_method: winget
+    install_parameter: IrfanSkiljan.IrfanView
+    sha256: ""
+    tags:
+      - images
+      - viewer
+
+  - id: awesome_open_source_ai
+    name: Awesome OS AI
+    description: DeepSeek-R1, Qwen, Phi-4 models and Ollama engines
+    category: open_source
+    group: Awesome подборки
+    version: GitHub
+    install_method: direct_link
+    install_parameter: https://github.com/suncloudsmoon/awesome-open-source-ai
+    sha256: ""
+    tags:
+      - awesome
+      - ai
+
+  - id: awesome_ai_apps
+    name: Awesome AI Apps
+    description: 80+ practical AI app examples, RAG & MCP servers
+    category: open_source
+    group: Awesome подборки
+    version: GitHub
+    install_method: direct_link
+    install_parameter: https://github.com/Arindam200/awesome-ai-apps
+    sha256: ""
+    tags:
+      - awesome
+      - apps
+
+  - id: sevenzip
+    name: 7-Zip
+    description: High compression ratio archiver file utility
+    category: utilities
+    group: Архиваторы
+    version: v23.01
+    install_method: winget
+    install_parameter: 7zip.7zip
+    sha256: ""
+    tags:
+      - utility
+      - archive
+
+  - id: sharex
+    name: ShareX
+    description: Screen capture, file sharing and productivity tool
+    category: utilities
+    group: Мультимедиа
+    version: v15.0.0
+    install_method: winget
+    install_parameter: ShareX.ShareX
+    sha256: ""
+    tags:
+      - screenshot
+      - capture
+
+  - id: potplayer
+    name: PotPlayer
+    description: Advanced hardware accelerated multimedia player
+    category: utilities
+    group: Мультимедиа
+    version: v1.7.220
+    install_method: winget
+    install_parameter: Daum.PotPlayer
+    sha256: ""
+    tags:
+      - video
+      - player
+
+  - id: revouninstaller
+    name: Revo Uninstaller
+    description: Clean uninstall programs and software trace remover
+    category: utilities
+    group: Системные утилиты
+    version: v2.4.5
+    install_method: winget
+    install_parameter: RevoUninstaller.RevoUninstaller
+    sha256: ""
+    tags:
+      - uninstaller
+      - utility
+
+  - id: adspower
+    name: AdsPower Browser
+    description: Anti detect browser for multiple accounts privacy
+    category: utilities
+    group: Браузеры
+    version: v5.6.0
+    install_method: winget
+    install_parameter: AdsPower.AdsPower
+    sha256: ""
+    tags:
+      - browser
+      - antidetect
+
+  - id: happ
+    name: Happ Client
+    description: Automated native application client
+    category: utilities
+    group: Системные утилиты
+    version: v1.0.0
+    install_method: winget
+    install_parameter: happ.happ
+    sha256: ""
+    tags:
+      - client
+      - utility
+
+  - id: chrome
+    name: Google Chrome
+    description: Fast and secure web browser by Google
+    category: utilities
+    group: Браузеры
+    version: v120.0
+    install_method: winget
+    install_parameter: Google.Chrome
+    sha256: ""
+    tags:
+      - browser
+      - web
+
+  - id: klite
+    name: K-Lite Codec Pack Standard
+    description: High quality video and audio decoding standard codecs
+    category: utilities
+    group: Мультимедиа
+    version: v18.0.0
+    install_method: winget
+    install_parameter: CodecGuide.K-LiteCodecPack.Standard
+    sha256: ""
+    tags:
+      - video
+      - codecs
+
+  - id: rtss
+    name: RivaTuner Statistics Server
+    description: Hardware monitoring, on screen display and stats
+    category: utilities
+    group: Системные утилиты
+    version: v7.3.5
+    install_method: winget
+    install_parameter: Guru3D.RTSS
+    sha256: ""
+    tags:
+      - system
+      - overlay
+
+  - id: steam
+    name: Steam
+    description: Valve digital PC gaming marketplace client
+    category: utilities
+    group: Игры
+    version: v1.0.0
+    install_method: winget
+    install_parameter: Valve.Steam
+    sha256: ""
+    tags:
+      - games
+      - client
+
+  - id: capcut
+    name: CapCut
+    description: Easy professional video creator editor desktop
+    category: utilities
+    group: Мультимедиа
+    version: v3.2.0
+    install_method: winget
+    install_parameter: ByteDance.CapCut
+    sha256: ""
+    tags:
+      - video
+      - editor
+
+  - id: telegram
+    name: Telegram Desktop
+    description: Fast secure instant messaging chat network
+    category: utilities
+    group: Мессенджеры
+    version: v4.14.9
+    install_method: winget
+    install_parameter: Telegram.TelegramDesktop
+    sha256: ""
+    tags:
+      - chat
+      - messenger
